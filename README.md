@@ -4,6 +4,10 @@ Turn product photos into an interactive clothing website with your AI agent. Hov
 
 By **Amir Mušić**. Interaction concept: [@cambreedesigns](https://x.com/cambreedesigns/status/2104999693113766152). This is an independent implementation.
 
+**Live demo:** [amirmushich.com/publications/interactive-clothing-hero](https://amirmushich.com/publications/interactive-clothing-hero/)
+
+Built by [Amir Mushich](https://amirmushich.com/?ref=gh-interactive-garment-starter). More of his builds on [amirmushich.com](https://amirmushich.com/?ref=gh-interactive-garment-starter) and [X](https://x.com/AmirMushich).
+
 ## Start in Codex or Claude Code
 
 Give [this repository](https://github.com/amirmushichge/interactive-garment-starter) to your coding agent and paste this message:
